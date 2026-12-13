@@ -1,0 +1,9 @@
+# Explicit Quaternary Hermitian LCD Code [25, 5, 16]_4^H
+# Field: F_4 = {0, 1, 2=w, 3=w^2} with w^2 = w + 1 and Hermitian conjugation conj(x) = x^2
+# Parameters: n=25, k=5, d=16, A_d=210 (70 projective), rank(G G^dagger)=5, det(G G^dagger)=1
+# Induced maximal-entanglement binary EAQECC: [[25, 5, 16; 20]]_2
+1000003312122033003130321
+0100020331312201300313032
+0010012033031223130021303
+0001031203203120313032130
+0000133120220310031303213

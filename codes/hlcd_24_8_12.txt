@@ -1,0 +1,12 @@
+# Explicit Quaternary Hermitian LCD Code [24, 8, 12]_4^H
+# Field: F_4 = {0, 1, 2=w, 3=w^2} with w^2 = w + 1 and Hermitian conjugation conj(x) = x^2
+# Parameters: n=24, k=8, d=12, A_d=570 (190 projective), rank(G G^dagger)=8, det(G G^dagger)=1
+# Induced maximal-entanglement binary EAQECC: [[24, 8, 12; 16]]_2
+100000002120103131001323
+010000001212010333100132
+001000003121201023310013
+000100000312120132331001
+000010001031212013233100
+000001000103121201323310
+000000102010312100132331
+000000011201031210013233

@@ -1,0 +1,9 @@
+# Explicit Quaternary Hermitian LCD Code [29, 5, 19]_4^H
+# Field: F_4 = {0, 1, 2=w, 3=w^2} with w^2 = w + 1 and Hermitian conjugation conj(x) = x^2
+# Parameters: n=29, k=5, d=19, A_d=153 (51 projective), rank(G G^dagger)=5, det(G G^dagger)=1
+# Induced maximal-entanglement binary EAQECC: [[29, 5, 19; 24]]_2
+10000333230122001202020112133
+01000233320012210120302013213
+00100123331001201012330202321
+00010212331100110101033022232
+00001221233110031010103303223

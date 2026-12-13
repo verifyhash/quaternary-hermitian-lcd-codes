@@ -1,0 +1,11 @@
+# Explicit Quaternary Hermitian LCD Code [29, 7, 16]_4^H
+# Field: F_4 = {0, 1, 2=w, 3=w^2} with w^2 = w + 1 and Hermitian conjugation conj(x) = x^2
+# Parameters: n=29, k=7, d=16, A_d=246 (82 projective), rank(G G^dagger)=7, det(G G^dagger)=1
+# Induced maximal-entanglement binary EAQECC: [[29, 7, 16; 22]]_2
+10000000321303220111132101031
+01000001302323113310120000231
+00100002303102220032101233332
+00010001312330201001113210303
+00001003032201021212120100210
+00000103210031110013131212333
+00000011101110001111011101111

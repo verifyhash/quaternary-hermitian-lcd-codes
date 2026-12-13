@@ -1,0 +1,30 @@
+{
+  "title": "Nine New Best-Known Quaternary Hermitian LCD Codes (n <= 30) and Maximal-Entanglement Binary EAQECCs",
+  "upload_type": "software",
+  "description": "Nine explicit quaternary Hermitian linear complementary dual (LCD) codes [n,k,d]_4^H of length n<=30 improving Araya and Harada (2024, Table 6), Abdukhalikov-Ho-Shat (2026), and Lee (2026), closing four open parameters ([21,8,10], [25,5,16], [28,7,16], [29,5,19]) to the linear upper bound, improving five further lower bounds ([24,8,12], [26,9,12], [27,10,12], [29,7,16], [29,8,15]), and yielding nine maximal-entanglement binary EAQECCs improving Table IV of Li et al. (2026).",
+  "creators": [
+    {
+      "name": "VerifyHash",
+      "affiliation": "VerifyHash"
+    }
+  ],
+  "license": "mit",
+  "version": "1.0.0",
+  "keywords": [
+    "LCD codes",
+    "quaternary Hermitian LCD codes",
+    "coding theory",
+    "finite fields",
+    "EAQECC",
+    "quantum error-correcting codes",
+    "side-channel countermeasures"
+  ],
+  "access_right": "open",
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/verifyhash/quaternary-hermitian-lcd-codes/releases/tag/v1.0.0",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    }
+  ]
+}

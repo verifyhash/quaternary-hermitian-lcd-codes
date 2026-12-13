@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use these verified mathematical artifacts, please cite this release."
+title: "Nine New Best-Known Quaternary Hermitian LCD Codes (n <= 30) and Maximal-Entanglement Binary EAQECCs"
+type: software
+authors:
+  - name: "VerifyHash"
+version: "1.0.0"
+date-released: "2026-12-13"
+license: MIT
+repository-code: "https://github.com/verifyhash/quaternary-hermitian-lcd-codes"
+doi: "10.5281/zenodo.25140381"
